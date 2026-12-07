@@ -1,7 +1,7 @@
 ---
 tech: false
 draft: false
-slug: ettina-bhuja
+slug: ettina-bhuja-hike
 title: Ettina Bhuja Hike
 publishedOn: 2026-10-23
 lastEditedOn: 2026-10-23
