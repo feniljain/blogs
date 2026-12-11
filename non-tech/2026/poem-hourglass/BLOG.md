@@ -1,16 +1,14 @@
 ---
 tech: false
-draft: true
+draft: false
 slug: poem-hourglass
 title: Poem Hourglass
-publishedOn: 2026-06-30
-lastEditedOn: 2026-06-30
+publishedOn: 2026-12-11
+lastEditedOn: 2026-12-11
 ---
 <p align="center">
-<img src="https://images.fknil.com/blogs/poem-joy-of-a-send/under-stars-in-front-of-boulder.jpg" alt="Me sitting under stars in front of a boulder getting ready to climb it" />
+<img src="https://images.fknil.com/blogs/poem-hourglass/tree-with-overgrowth.webp" alt="Tree with hanging overgrowth shot during Ettina Bhuja hike" />
 </p>
-
-Preface: TODO
 
 <pre>
 <em>

@@ -3,19 +3,17 @@ tech: false
 draft: true
 slug: poem-passing-by
 title: Poem Passing by
-publishedOn: 2026-06-30
-lastEditedOn: 2026-06-30
+publishedOn: 2026-12-11
+lastEditedOn: 2026-12-11
 ---
 <p align="center">
-<img src="https://images.fknil.com/blogs/poem-joy-of-a-send/under-stars-in-front-of-boulder.jpg" alt="Me sitting under stars in front of a boulder getting ready to climb it" />
+<img src="https://images.fknil.com/blogs/poem-hourglass/tree-in-ettina-bhuja.webp" alt="Tree with hanging overgrowth shot during Ettina Bhuja hike" />
 </p>
-
-Preface: TODO
 
 <pre>
 <em>
-Tick tock
-Tick tock
+Tick tock.
+Tick tock.
 My eyes caught the running clock.
 Furious it grows of stare.
 Taxing me with crawling fare.
@@ -24,9 +22,9 @@ When will it end?
 When can I go?
 Why does the time move so slow!?
 
-The day ends you fly home
-Doom scrolling, spending time alone
-At a point you start to weep
+The day ends, you fly home.
+Doom scrolling, spending time alone.
+At a point you start to weep.
 When can I sleep?
 
 Living life a second at a time.
