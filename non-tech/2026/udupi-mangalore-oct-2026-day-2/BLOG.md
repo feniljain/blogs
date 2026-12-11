@@ -1,6 +1,6 @@
 ---
 tech: false
-draft: false
+draft: true
 slug: udupi-mangalore-oct-2026-day-2
 title: Udupi Mangalore Trip Day 2
 publishedOn: 2026-12-05
