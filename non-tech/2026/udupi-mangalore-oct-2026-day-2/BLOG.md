@@ -2,7 +2,7 @@
 tech: false
 draft: true
 slug: udupi-mangalore-oct-2026-day-2
-title: Udupi Mangalore Trip Day 2
+title: Udupi Mangalore Day 2
 publishedOn: 2026-12-05
 lastEditedOn: 2026-12-05
 ---
@@ -25,7 +25,22 @@ I recently (2nd-4th October 2026) went on a three day trip to Sakleshpur, Udupi 
 - Ended up standing the queue, it took freaking THREE HOURS!!
 - I caught up with my RSS feed, yapped with some Gujju aunties, took lots of photos, questioned my life choices, got married, had a family, WAIT WHAT, not the last two parts `xD`.
 - Did not get in just at the edge. Stood there itself for good 20-25 minutes.
-- Finally got in, did darshan, noticed a lot of ancient temple architecture.
+- Finally got in, did darshan, noticed a lot of ancient temple architecture. Noticed how different temples in south are.
+- Got out, bought some ladoo parsadam
+- Missed Bhojan Shalaya by few minutes.
+- Got out exhausted, my friends were happy.
+- Had some dahipuri for light snacks, no lunch
+- Decided to have lunch at "reunion ocean cafe". It was super crowded.
+- Didn't seem like we could sunset `:(`.
+- Decided to drive along the coast. Found a good empty set of protuding rocks.
+- Spent rest of the evening enjoying the beach and avoiding crabs. I saw an EXOSKELETON!
+- Left to come back to Mangalore. SO MUCH RAIN!! Its not titled most heavy rainfall of India for nothing.
+- We drive a bit, we take shelter and the cycle never ends. At one particular spot after Suratkhal, I thought we would be for hours, rain was so heavy there!
+- Somehow reached back, thankjsfully it was not raining in Mangalore.
+- Had bath and off for dinner at Shetty's.
+- Ordered Ghee roast Panner, squid, chicken and prawn. And all with Neer Dosa.
+- Ghee roast only tastes good for first few bites, I am not a fan of it.
+- Came back home and asleep.
 -------
 
 <p align="center">
