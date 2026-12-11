@@ -4,7 +4,7 @@ draft: false
 slug: udupi-mangalore-oct-2026-day-1
 title: Udupi Mangalore Trip Day 1
 publishedOn: 2026-11-27
-lastEditedOn: 2026-11-27
+lastEditedOn: 2026-12-11
 ---
 <p align="center">
 <img src="https://images.fknil.com/blogs/udupi-mangalore-oct-2026-day-1/ettina-bhuja.webp" alt="Ettina Bhuja" />
@@ -59,7 +59,7 @@ What about it is interesting you ask? Universities advertising AI in their cours
 
 We caught up on sleep on the train and reached Sakleshpur by `11:00`. `Ettina Bhuja` is around 30-40 km away from the main city and hence we needed a rickshaw to reach there. We tried haggling with rickshaw drivers outside the railway station, but they were too rude for us to continue. This is a pretty common occurrence with non-Kannada speakers, but in this case we had pushed Rakesh ahead to talk. And he's a local guy! After the unsuccessful attempt at getting a ride, we decided to walk to the bus station and try finding a ride from there.
 
-Sakleshpur's bus station is around 1.2 km away from the railway station. Displacement between both is super small, but the distance is long because of a lake. It was a nice walk around the lake and luckily we found a rickshaw driver willing to take us at reasonable prices. I covered the rest of the hike experience in this blog [here](/blog/ettina-bhuja/).
+Sakleshpur's bus station is around 1.2 km away from the railway station. Displacement between both is super small, but the distance is long because of a lake. It was a nice walk around the lake and luckily we found a rickshaw driver willing to take us at reasonable prices. I covered the rest of the hike experience in this blog [here](/blog/ettina-bhuja-hike/).
 
 After an exhausting hike, I was already feeling super groggy. Hence we decided to stop for a coffee on our way back. It was a random cafe in the middle of nowhere. I wasn't expecting much, but even that wasn't enough. Their coffee was amongst the worst coffee I have ever had! Absolute lowest in the charts. Something I find puzzling: there's filter coffee everywhere in and around Bengaluru. What is up with Sakleshpur? There was no good coffee to be found! I am pretty sure a lot of coffee grows in that area cause I could see plantations en route to the hike. Sadly, locals don't seem interested in sipping some of their harvest.
 
