@@ -10,6 +10,8 @@ lastEditedOn: 2026-12-11
 <img src="https://images.fknil.com/blogs/poem-hourglass/tree-in-ettina-bhuja.webp" alt="Tree with hanging overgrowth shot during Ettina Bhuja hike" />
 </p>
 
+TODO: preface
+
 <pre>
 <em>
 Tick tock.

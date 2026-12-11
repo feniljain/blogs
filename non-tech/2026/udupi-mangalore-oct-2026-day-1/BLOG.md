@@ -2,7 +2,7 @@
 tech: false
 draft: false
 slug: udupi-mangalore-oct-2026-day-1
-title: Udupi Mangalore Trip Day 1
+title: Udupi Mangalore Day 1
 publishedOn: 2026-11-27
 lastEditedOn: 2026-12-11
 ---
