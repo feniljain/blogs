@@ -10,6 +10,8 @@ lastEditedOn: 2026-12-14
 <img src="https://images.fknil.com/blogs/poem-passing-by/skandgiri-top.webp" alt="A man standing on top of rock pillar with sunrise in background" />
 </p>
 
+Are you enjoying your life or just passing by?
+
 <pre>
 <em>
 Tick tock.
