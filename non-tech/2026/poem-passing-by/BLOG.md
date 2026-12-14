@@ -1,24 +1,22 @@
 ---
 tech: false
-draft: true
+draft: false
 slug: poem-passing-by
 title: Poem Passing by
-publishedOn: 2026-12-11
-lastEditedOn: 2026-12-11
+publishedOn: 2026-12-14
+lastEditedOn: 2026-12-14
 ---
 <p align="center">
-<img src="https://images.fknil.com/blogs/poem-hourglass/tree-in-ettina-bhuja.webp" alt="Tree with hanging overgrowth shot during Ettina Bhuja hike" />
+<img src="https://images.fknil.com/blogs/poem-passing-by/skandgiri-top.webp" alt="A man standing on top of rock pillar with sunrise in background" />
 </p>
-
-TODO: preface
 
 <pre>
 <em>
 Tick tock.
 Tick tock.
-My eyes caught the running clock.
+Eyes caught the running clock.
 Furious it grows of stare.
-Taxing me with crawling fare.
+Taxing with crawling fare.
 
 When will it end?
 When can I go?
