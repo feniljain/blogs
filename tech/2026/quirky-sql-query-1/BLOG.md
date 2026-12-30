@@ -1,7 +1,7 @@
 ---
 tech: true
 draft: false
-slug: 'query-sql-query-1'
+slug: 'quirky-sql-query-1'
 title: 'Quirky SQL Query: Part 1'
 publishedOn: '2026-12-16'
 lastEditedOn: '2026-12-16'

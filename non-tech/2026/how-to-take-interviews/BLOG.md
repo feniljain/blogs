@@ -28,5 +28,6 @@ lastEditedOn: 2026-08-01
 - Enter an interview thinking you want to hire the person by default.
 - What does it mean to take an interview in this era? What properties are you looking for? Is it just vibe hiring?
 - Do not give super big tasks which candidates need to spend a lot of time into even before the first interview.
+- https://sanchayanmaity.net/notes/weekly-2026-w52/: "There are two kinds of interviewers. One who indexes on what you already know and one who indexes on what you can do. I have never cleared an interview with the former."
 
 - https://x.com/arpit_bhayani/status/2118702665337348405
